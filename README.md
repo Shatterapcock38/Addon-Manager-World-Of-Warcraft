@@ -41,16 +41,16 @@ WoW Forever,Classic,Retail Must have addons PVP,RP,Fishing,Rogue,Warlock,WeakAur
 
 ### **🎮 Load Modes**
 Four independent configurations for different playstyles:
-- **Mythic+** – Dungeon-specific loadouts
-- **Raid** – Raid-focused addon sets
-- **PvP** – Battleground/Arena configurations
-- **Global** – Everyday addon presets
+- **Mythic+** – Dungeon-specific loadouts.
+- **Raid** – Raid-focused addon sets.
+- **PvP** – Battleground/Arena configurations.
+- **Global** – Everyday addon presets.
 
 Features:
-- Double-click to switch modes
-- Temporary session overrides
-- Automatic UI reload
-- Protected dependencies respected
+- Double-click to switch modes.
+- Temporary session overrides.
+- Automatic UI reload.
+- Protected dependencies respected.
 
 ### **🛠️ Built-in Tools (20+)**
 **Game Settings:**
